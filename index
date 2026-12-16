@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nel. | 26NEL ポートフォリオ</title>
+<meta name="description" content="イラストレーター・キャラクターデザイナー Nel. のポートフォリオ。進化系VTuber、陽怪シリーズ、ボードゲーム『つんどく』など。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#24202e; --sub:#6b6478; --bg:#fffdf7; --card:#ffffff; --line:#eee6da;
+  --rainbow:linear-gradient(90deg,#ff6b6b,#ffb84d,#ffe14d,#6be0a0,#5bc0ff,#a78bfa,#ff6b6b);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;
+  line-height:1.8;word-break:auto-phrase}
+a{color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+/* 虹色に変わるライン：Nel. は体の色が虹色に変わるキャラクター */
+.rainbow-bar{height:6px;background:var(--rainbow);background-size:200% 100%;animation:flow 8s linear infinite}
+@keyframes flow{to{background-position:200% 0}}
+@keyframes hue{to{filter:hue-rotate(360deg)}}
+
+header.hero{padding:56px 0 40px}
+.hero-grid{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center}
+.avatar{width:220px;height:220px;border-radius:50%;padding:6px;background:var(--rainbow);background-size:200% 100%;animation:flow 8s linear infinite}
+.avatar img{width:100%;height:100%;object-fit:cover;border-radius:50%;background:#fff;display:block}
+.brand{font-size:14px;letter-spacing:.2em;color:var(--sub);margin:0}
+h1{font-size:clamp(44px,8vw,72px);line-height:1.1;margin:.1em 0 .2em;font-weight:900}
+h1 .dot{display:inline-block;color:#ffcf33;animation:hue 6s linear infinite}
+.role{font-size:18px;font-weight:700;margin:0 0 12px}
+.lead{margin:0;color:var(--sub)}
+nav.top{display:flex;gap:18px;flex-wrap:wrap;margin-top:20px}
+nav.top a{text-decoration:none;font-weight:700;font-size:15px;padding:6px 16px;border:2px solid var(--ink);border-radius:999px}
+nav.top a:hover{background:var(--ink);color:#fff}
+
+section{padding:40px 0}
+h2{font-size:26px;margin:0 0 20px;font-weight:900;display:flex;align-items:center;gap:12px}
+h2::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--rainbow);background-size:400% 100%;animation:flow 6s linear infinite}
+
+.now{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:0;padding:0;list-style:none}
+.now li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.now b{display:block;font-size:17px;margin-bottom:4px}
+.now span{color:var(--sub);font-size:14px}
+
+.works{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.work{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;position:relative;overflow:hidden}
+.work::after{content:"";position:absolute;left:0;top:0;right:0;height:5px;background:var(--c,#ffcf33)}
+.work .kind{font-size:12px;letter-spacing:.12em;color:var(--sub);font-weight:700}
+.work h3{font-size:21px;margin:4px 0 8px}
+.work p{margin:0;font-size:15px;color:#3d3747}
+
+.links{display:flex;flex-wrap:wrap;gap:12px;padding:0;margin:0;list-style:none}
+.links a{display:inline-block;text-decoration:none;font-weight:700;padding:10px 20px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.links a:hover{border-color:var(--ink)}
+
+footer{padding:32px 0 48px;color:var(--sub);font-size:13px;text-align:center}
+
+@media (max-width:720px){
+  .hero-grid{grid-template-columns:1fr;text-align:center;justify-items:center}
+  nav.top{justify-content:center}
+  .avatar{width:180px;height:180px}
+  .now,.works{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="rainbow-bar"></div>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="avatar"><img src="me.png" alt="Nel. の自己紹介イラスト" width="220" height="220"></div>
+    <div>
+      <p class="brand">26NEL</p>
+      <h1>Nel<span class="dot">.</span></h1>
+      <p class="role">イラストレーター／キャラクターデザイナー／進化系VTuber</p>
+      <p class="lead">キャラクター、ボードゲーム、手芸、インタラクティブアートまで。<br>「見る人が元気になる世界観」を、絵と体験の両方でつくっています。</p>
+      <nav class="top"><a href="#works">Works</a><a href="#now">Now</a><a href="#links">Links</a></nav>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="now">
+    <h2>いまやっていること</h2>
+    <ul class="now">
+      <li><b>VTuber「Nel.」</b><span>2026年11月24日（進化の日）にデビュー。</span></li>
+      <li><b>ボードゲーム制作</b><span>ミニチュア本を積み上げる『つんどく』を試作中。製品化をめざす。</span></li>
+    </ul>
+  </section>
+
+  <section id="works">
+    <h2>Works</h2>
+    <div class="works">
+      <article class="work" style="--c:#ffcf33">
+        <div class="kind">VTUBER / CHARACTER</div>
+        <h3>進化系VTuber「Nel.」</h3>
+        <p>クエストをクリアすることで進化していく、進化系VTuber。キャラクターデザインも自分で手がけた。</p>
+      </article>
+      <article class="work" style="--c:#ff8a5b">
+        <div class="kind">ILLUSTRATION SERIES</div>
+        <h3>陽怪（ようかい）</h3>
+        <p>日本の妖怪を、見る人を元気にする存在として描き直すシリーズ。元の伝承を調べ、性質を前向きに反転させてデザインする。第1作は「一つ目小僧」。</p>
+      </article>
+      <article class="work" style="--c:#6be0a0">
+        <div class="kind">BOARD GAME</div>
+        <h3>つんどく</h3>
+        <p>ミニチュアの本を積み上げていく、ジェンガ型のボードゲーム。3つの遊び方と、3段の本棚型ケースを設計し、手作業で試作している。</p>
+      </article>
+      <article class="work" style="--c:#5bc0ff">
+        <div class="kind">INTERACTIVE / SOUND</div>
+        <h3>ちょうどよいつながり</h3>
+        <p>同じ場所にいながら、聞こえる音を一人ひとりがミキサーで調整できるサウンドインスタレーション。孤立でもつながりすぎでもない距離を探る。</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="links">
+    <h2>Links</h2>
+    <ul class="links">
+      <li><a href="https://github.com/nel-createsi2" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://www.youtube.com/@Nel_0v0" target="_blank" rel="noopener">YouTube</a></li>
+      <li><a href="https://x.com/Nel_0v0" target="_blank" rel="noopener">X</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="rainbow-bar" style="max-width:120px;margin:0 auto 16px;border-radius:3px"></div>
+  © 2026 Nel. / 26NEL ・ このサイトは GitHub Pages で公開しています
+</footer>
+</body>
+</html>
